@@ -1,5 +1,7 @@
 child
 parent
-result.txt
-.vscode/
+batcher
+*.txt
 *.o
+*.docx
+.vscode/
